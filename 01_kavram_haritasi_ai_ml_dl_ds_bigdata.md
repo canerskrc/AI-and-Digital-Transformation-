@@ -1,5 +1,5 @@
 # Kavram Haritası: AI, ML, DL, Veri Bilimi ve Büyük Veri
-Yapı Kredi – Yapay Zekâ Okuryazarlığı ve Farkındalık Eğitimi (Modül 1)
+Yapay Zekâ Okuryazarlığı ve Farkındalık (Modül 1)
 
 Bu dokümanın amacı, sunumda tek slayta sığmayan kavramları netleştirmek ve katılımcılara ortak bir dil kazandırmaktır. Buradaki tanımlar “kurumsal kullanım” perspektifinde yazılmıştır: teknik doğruluk korunur, gereksiz matematik ve implementasyon detaylarına girilmez.
 
@@ -143,8 +143,7 @@ Büyük veri tek başına avantaj değildir. Kalitesiz/yanlı veri, daha büyük
 
 ---
 
-## 7) Sık Sorulan Yanlış Eşleştirmeler (Kafa Karışıklığını Önlemek)
-
+## 7) Sık Sorulan Yanlış Eşleştirmeler
 - “AI = ChatGPT” değildir. ChatGPT, AI uygulamalarının bir alt sınıfıdır (generative AI / LLM tabanlı).
 - “Veri bilimi = model kurma” değildir. DS, değer üretim sürecidir.
 - “Büyük veri varsa AI kesin iyi çalışır” doğru değildir. Veri kalitesi belirleyicidir.
@@ -152,7 +151,7 @@ Büyük veri tek başına avantaj değildir. Kalitesiz/yanlı veri, daha büyük
 
 ---
 
-## 8) Banka İçi Dil Birliği için Tek Cümlelik Özetler (Slayta Taşınabilir)
+## 8) Kurum İçi Dil Birliği için Tek Cümlelik Özetler
 
 - AI: Karar destek üretmek için yöntemler çatısı
 - ML: Veriden öğrenerek tahmin/sınıflandırma yapan alt alan
@@ -161,11 +160,3 @@ Büyük veri tek başına avantaj değildir. Kalitesiz/yanlı veri, daha büyük
 - Büyük Veri: Ölçek nedeniyle özel veri altyapısı gerektiren ekosistem
 
 ---
-
-## 9) Modül-1 ile Bağlantı: Bu Dokümanın Sunumdaki Rolü
-Sunumda amaç “zihinsel model” kurmaktır; tanımlar bu dokümana taşınır.
-Bu sayede:
-- Slayt sadeleşir
-- Eğitmenin anlatımı güçlenir
-- Katılımcı eğitim sonrası tek kaynaktan geri dönebilir
-
